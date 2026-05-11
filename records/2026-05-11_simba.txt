@@ -1,0 +1,11 @@
+Date          : 2026-05-11
+Time          : 10:47
+Patient Name  : simba
+Species       : dog
+Breed         : German s
+Age           : 23 years
+Weight        : 34kg
+Owner         : kamanda
+Phone         : 07896543
+Reason        : sick
+Recorded by   : kamandapeter

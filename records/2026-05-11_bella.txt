@@ -1,0 +1,11 @@
+Date          : 2026-05-11
+Time          : 09:43
+Patient Name  : bella
+Species       : cat
+Breed         : british shorthair
+Age           : 12 years
+Weight        : 13kg
+Owner         : kamanda
+Phone         : 07689546
+Reason        : sick
+Recorded by   : kamandapeter

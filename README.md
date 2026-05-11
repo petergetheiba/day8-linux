@@ -69,34 +69,45 @@ A complete interactive veterinary patient intake system
 combining variables, user input, logging and pipeline
 summary into one unified script — day8_main.sh
 
-### System Flow
-========================================
-Kamanda Veterinary Clinic
-Configuration variables loaded
-     ↓
---- PATIENT INTAKE FORM ---
-read -p collects patient details
-one question at a time
-↓
-PATIENT RECORD GENERATED
-variables displayed in formatted output
-Record saved to records/DATE_NAME.txt
-↓
-PIPELINE SUMMARY
-record count, log file, directories
-Done! ✓
+## System Flow
 
+```
+========================================
+  Kamanda Veterinary Clinic
+  Configuration variables loaded
+========================================
+         ↓
+--- PATIENT INTAKE FORM ---
+  read -p collects patient details
+  one question at a time
+         ↓
+========================================
+  PATIENT RECORD GENERATED
+  variables displayed in formatted output
+  Record saved to records/DATE_NAME.txt
+========================================
+         ↓
+========================================
+  PIPELINE SUMMARY
+  record count, log file, directories
+========================================
+  Done! ✓
+```
 ## Project Structure
+
+```
 day8-linux/
-├── day8_main.sh              # main combined script
+├── day8_main.sh                    # main combined script
 ├── records/
-│   ├── 2026-05-11_simba.txt  # patient record 1
-│   ├── 2026-05-11_bella.txt  # patient record 2
+│   ├── 2026-05-11_simba.txt        # patient record 1
+│   └── 2026-05-11_bella.txt        # patient record 2
 ├── logs/
-│   └── pipeline_TIMESTAMP.log # auto-generated log
-├── data/                     # input directory
-├── output/                   # output directory
-└── README.md                 # documentation
+│   └── pipeline_TIMESTAMP.log      # auto-generated log
+├── data/                           # input directory
+├── output/                         # output directory
+└── README.md                       # documentation
+```
+
 
 ## Key Insight from Today
 The most important thing I learned today:
@@ -138,6 +149,8 @@ value of data engineering in animal health.
 | Two separate scripts causing duplicate header | Clinic name appeared twice | Combined everything into one script |
 
 ## Days 3 to 8 — The Full Journey
+
+```
 Day 3 → find files
 Day 4 → secure files
 Day 5 → filter data

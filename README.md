@@ -158,6 +158,58 @@ Day 6 → transform data
 Day 7 → pipe and log data
 Day 8 → automate with variables and scripts
 
+## Quick Reference Card
+
+```bash
+# ─────────────────────────────────────────
+# VARIABLES & USER INPUT QUICK REFERENCE
+# ─────────────────────────────────────────
+
+# CREATING VARIABLES
+name="Peter"              # string variable
+weight=12                 # number variable
+TODAY=$(date +%Y-%m-%d)  # store command output
+
+# READING VARIABLES
+echo $name                # basic read
+echo "${name}kg"          # variable inside text
+echo "Hello $name"        # variable in sentence
+
+# SPECIAL BUILT-IN VARIABLES
+$USER    # current logged in user
+$HOME    # home directory path
+$PWD     # current working directory
+$0       # name of the script
+$1 $2    # arguments passed to script
+$#       # number of arguments
+$?       # exit status of last command (0=success)
+
+# USER INPUT
+read name                          # basic input
+read -p "Enter name: " name        # with prompt
+read -sp "Enter password: " pass   # silent input
+read -t 10 -p "Enter: " name       # with timeout
+
+# COMMAND SUBSTITUTION
+today=$(date +%Y-%m-%d)
+count=$(wc -l < file.csv)
+user=$(whoami)
+
+# ARITHMETIC
+echo $((5 + 3))           # addition     → 8
+echo $((10 - 4))          # subtraction  → 6
+echo $((3 * 4))           # multiply     → 12
+echo $((10 / 3))          # divide       → 3
+echo $((10 % 3))          # remainder    → 1
+count=$((count + 1))      # increment
+
+# VARIABLE RULES
+name="Peter"   # ✅ no spaces around =
+name = "Peter" # ❌ spaces cause errors
+$NAME          # ⚠️  different from $name — case sensitive
+# ─────────────────────────────────────────
+```
+
 ## My Background
 Veterinarian transitioning into Data Engineering.
 Currently: ALX Professional Foundations + self-learning Linux.
